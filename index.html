@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huaiyu Li | Personal Homepage</title>
+  <meta name="description" content="Personal academic homepage of Huaiyu Li, M.S. student in Electrical Engineering at Stevens Institute of Technology." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Huaiyu Li</h1>
+      <p class="tagline">M.S. Student in Electrical Engineering | Stevens Institute of Technology</p>
+      <div class="contact">
+        <span>📍 Jersey City, NJ</span>
+        <a href="mailto:hli165@stevens.edu">hli165@stevens.edu</a>
+        <a href="tel:+15512208161">+1 551 220 8161</a>
+      </div>
+      <div class="hero-buttons">
+        <a class="btn" href="#about">About</a>
+        <a class="btn btn-outline" href="#research">Research</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am currently pursuing an M.S. in Electrical Engineering at Stevens Institute of Technology.
+        My academic and research interests include speech processing, deep learning, voice-related AI,
+        model compression, and intelligent systems. I enjoy combining theory and implementation to build
+        efficient and practical AI systems.
+      </p>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <h3>Stevens Institute of Technology, Hoboken, NJ</h3>
+          <span>Sept 2025 – May 2027</span>
+        </div>
+        <p><strong>M.S. in Electrical Engineering</strong></p>
+        <p>First-semester GPA: 3.85/4.00</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <h3>Chengdu University of Information Technology (CUIT), Chengdu, China</h3>
+          <span>Sept 2020 – Jun 2024</span>
+        </div>
+        <p><strong>B.Eng. in Integrated Circuit Design and Integration System</strong></p>
+      </div>
+    </section>
+
+    <section id="research" class="card">
+      <h2>Research Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <h3>Research Institute of Neural Networks and Image Recognition, Beijing University of Technology</h3>
+          <span>Jun 2024 – Jan 2026</span>
+        </div>
+        <p><strong>Major Participant | Supervisor: Assoc. Prof. Ruwei Li</strong></p>
+        <ul>
+          <li>Investigated modern deepfake (fake voice) detection methods and identified key limitations; proposed targeted optimization strategies.</li>
+          <li>Built and trained a Swin-Transformer baseline; benchmarked against baseline and state-of-the-art models.</li>
+          <li>Improved accuracy and inference speed by implementing an end-to-end speech feature extraction module and a knowledge distillation framework.</li>
+          <li>Enhanced zero-shot generalization via semi-supervised pseudo-label training.</li>
+          <li>Contributed to a manuscript accepted by Arabian Journal for Science and Engineering (AJSE-D-24-11395R3) as 3rd author.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <h3>Intelligent Traditional Chinese Medicine Consultation System</h3>
+          <span>Jun 2024 – Feb 2025</span>
+        </div>
+        <p><strong>Project / Research Development</strong></p>
+        <ul>
+          <li>Developed an intelligent health-management LLM for local desktop and mobile service deployment.</li>
+          <li>Constructed a training dataset from senior TCM practitioners' prescription consultation data.</li>
+          <li>Fine-tuned the model using Q&amp;A pairs and added dialogue boundaries to reduce hallucinations.</li>
+          <li>Improved API documentation and integrated Whisper speech recognition for voice-based consultations.</li>
+          <li>Built a local user interface with PyQt5.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <h3>Design of Flight Controller for Multi-Rotor UAVs</h3>
+          <span>Nov 2023 – Jun 2024</span>
+        </div>
+        <p><strong>Graduation Project | Supervisor: Prof. Tianbao Wang</strong></p>
+        <ul>
+          <li>Designed a versatile drone flight controller aligned with Pixhawk standards.</li>
+          <li>Completed controller analysis and hardware architecture design using Altium Designer.</li>
+          <li>Performed modular simulation and verification with Proteus.</li>
+          <li>Implemented control algorithms and ROS-based A* autonomous obstacle avoidance and path planning on Ubuntu.</li>
+          <li>Programmed firmware and validated functionality with QGroundControl integration.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <h3>Distilling Whisper: A CNN-Enhanced Student Model for Efficient Speech Recognition</h3>
+          <span>Stevens Institute of Technology</span>
+        </div>
+        <ul>
+          <li>Built a lightweight student ASR model by distilling OpenAI Whisper for real-time and resource-constrained deployment.</li>
+          <li>Designed a convolution-enhanced encoder with a compact 4-layer Transformer decoder.</li>
+          <li>Implemented multi-objective distillation loss using CE, KL divergence, and encoder hidden-state regression.</li>
+          <li>Evaluated on LibriSpeech to reduce inference cost while maintaining competitive WER.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="activities" class="card">
+      <h2>Extracurricular Activities</h2>
+      <ul>
+        <li>Participant, 3rd Prize, 2022 Asia and Pacific Mathematical Contest in Modeling (APMCM)</li>
+        <li>Participant, 3rd Prize, 7th China International College Students' “Internet+” Innovation and Entrepreneurship Competition</li>
+        <li>Secretary, Students’ Union, College of Communication Engineering, CUIT (Sep 2020 – Sep 2021)</li>
+        <li>Secretary, Innovation and Entrepreneurship Center for CUIT Students (Sep 2020 – Sep 2021)</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>
+          <h3>Languages</h3>
+          <p>Mandarin (native), English (intermediate)</p>
+        </div>
+        <div>
+          <h3>Programming</h3>
+          <p>C, Python, Verilog, Assembly</p>
+        </div>
+        <div>
+          <h3>Deep Learning</h3>
+          <p>PyTorch, CNN, LSTM, Transformer, Swin Transformer</p>
+        </div>
+        <div>
+          <h3>Software & Tools</h3>
+          <p>Cadence, Altium Designer, Quartus, Windows, Linux, Git</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Huaiyu Li. Built with GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>
